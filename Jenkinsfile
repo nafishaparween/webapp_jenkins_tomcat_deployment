@@ -33,7 +33,7 @@ pipeline{
    stage("deploy"){
 	   steps{
 
-      sshagent(['tomcat']){
+     sshagent(credentials: ['tomcat-password'], executable: '') {
 
 	        sh """
                  
