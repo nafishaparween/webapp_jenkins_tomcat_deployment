@@ -37,10 +37,10 @@ pipeline{
 
 	        sh """
                  
-            scp -o StrictHostKeyChecking=no target/myweb.war ec2-user@43.204.109.89:/home/ec2-user/tomcat10/webapps/
+            scp -o StrictHostKeyChecking=no target/myweb.war ec2-user@13.126.115.109:/home/ec2-user/tomcat10/webapps/
 
-              ssh ec2-user@43.204.109.89 /home/ec2-user/tomcat10/bin/shutdown.sh
-               ssh ec2-user@43.204.109.89 /home/ec2-user/tomcat10/bin/startup.sh
+              ssh ec2-user@13.126.115.109 /home/ec2-user/tomcat10/bin/shutdown.sh
+               ssh ec2-user@13.126.115.109 /home/ec2-user/tomcat10/bin/startup.sh
             
           
           """
