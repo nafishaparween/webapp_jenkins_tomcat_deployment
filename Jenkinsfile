@@ -28,7 +28,7 @@ pipeline{
        stage("package"){
 	    steps{
 		 sh 'mvn clean package'
-                 sh "mv target/*.war target/myweb.war"
+                 sh "mv target/*.war target/myweb_assign.war"
 
 		}
 		}
