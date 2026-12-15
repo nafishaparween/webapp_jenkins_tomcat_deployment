@@ -3,7 +3,9 @@ pipeline{
         jdk 'JAVA_HOME'
         maven 'M2_HOME'
     }
-     agent any
+     agent {
+		 label 'jenkins_slave'
+	 }
 	  
 	  stages{
 	  
