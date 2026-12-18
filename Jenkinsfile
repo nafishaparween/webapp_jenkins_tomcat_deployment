@@ -55,7 +55,7 @@ pipeline{
 		  {
    steps{
 
- 	 nexusArtifactUploader artifacts: [[artifactId: 'idream-it-solutions', classifier: '', file: 'target/myweb.war', type: 'war']], credentialsId: 'nexus', groupId: 'com.idream.webapp', nexusUrl: '35.154.124.78:8081', nexusVersion: 'nexus3', protocol: 'http', repository: 'backupRepo', version: '1.3'
+ 	 nexusArtifactUploader artifacts: [[artifactId: 'idream-it-solutions', classifier: '', file: 'target/myweb.war', type: 'war']], credentialsId: 'nexus', groupId: 'com.idream.webapp', nexusUrl: '35.154.124.78:8081', nexusVersion: 'nexus3', protocol: 'http', repository: 'backupRepo', version: '1.4'
 	  }
 	
  }
