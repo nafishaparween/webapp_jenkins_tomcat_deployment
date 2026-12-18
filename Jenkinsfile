@@ -30,25 +30,25 @@ pipeline{
 
 		}
 		}
-   stage("deploy"){
-	   steps{
+//    stage("deploy"){
+// 	   steps{
 
-     sshagent(credentials: ['tomcat-password'], executable: '') {
+//      sshagent(credentials: ['tomcat-password'], executable: '') {
 
-	        sh """
+// 	        sh """
                  
-            scp -o StrictHostKeyChecking=no target/myweb.war ec2-user@13.126.115.109:/home/ec2-user/tomcat10/webapps/
+//             scp -o StrictHostKeyChecking=no target/myweb.war ec2-user@13.126.115.109:/home/ec2-user/tomcat10/webapps/
 
-              ssh ec2-user@13.126.115.109 /home/ec2-user/tomcat10/bin/shutdown.sh
-               ssh ec2-user@13.126.115.109 /home/ec2-user/tomcat10/bin/startup.sh
+//               ssh ec2-user@13.126.115.109 /home/ec2-user/tomcat10/bin/shutdown.sh
+//                ssh ec2-user@13.126.115.109 /home/ec2-user/tomcat10/bin/startup.sh
             
           
-          """
+//           """
 
-}
+// }
 
 	   
-		}
+// 		}
 		  
 	  }
  stage(backup)
