@@ -50,7 +50,7 @@ pipeline{
 	   
 // 		}
 		  
-	  }
+	  //}
  stage(backup)
 		  {
    steps{
